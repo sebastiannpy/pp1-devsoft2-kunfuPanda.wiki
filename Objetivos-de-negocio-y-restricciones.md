@@ -1,12 +1,11 @@
-## 📊 Restricciones y Objetivos de Negocio
+##  Restricciones y Objetivos de Negocio
 
-| Descripción | Impacto en el negocio |
-|-------------|------------------------|
-| Rediseñar el sistema de monitoreo para soportar expansión nacional e internacional | Permite escalar de 2,500 a 30,000 clientes en 12 meses y entrar a 10 países en 3 años |
-| Soporte para hasta 50,000 señales por minuto en picos | Permite manejar eventos masivos sin degradación del servicio |
-| Cambios legales/económicos por país | Permite rápida expansión internacional cumpliendo normativas locales |
-| Desarrollo completo en 12 meses | Reduce riesgos de retrasos y sobrecostos, alineando el proyecto con los objetivos corporativos |
-| Uso de tecnologías específicas: Python| Establece una base tecnológica moderna y escalable |
-| Seguridad total: confidencialidad, integridad, prevención de suplantaciones | Protege la reputación de la empresa y la privacidad del cliente |
-| Cambios tecnológicos | Aumenta la capacidad de adaptación frente a nuevas tecnologías |
-
+| Descripción | Tipo |
+|-------------|------|
+| Rediseñar el sistema de monitoreo para soportar expansión nacional e internacional | Objetivo de negocio |
+| Soporte para hasta 50,000 señales por minuto en picos | Restricción tecnológica |
+| Cambios legales/económicos por país | Restricción de negocio |
+| Desarrollo completo en 12 meses | Objetivo de negocio |
+| Uso de tecnologías específicas: Python | Restricción tecnológica |
+| Seguridad total: confidencialidad, integridad, prevención de suplantaciones | Objetivo de negocio |
+| Cambios tecnológicos | Restricción tecnológica |
