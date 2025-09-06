@@ -19,14 +19,6 @@ La vista de contexto muestra cómo el sistema de monitoreo de ABC interactúa co
 - **Servicios de Emergencia**  
   Policía, bomberos y servicios de primeros auxilios que reciben alarmas automáticas desde el sistema.
 
-- **Familiares de Clientes**  
-  Reciben notificaciones de eventos o alarmas generadas por el sistema.
-
-- **Servicios de Análisis (Futuro)**  
-  Sistema externo o módulo interno que procesa datos históricos para generar modelos predictivos.
-
----
-
 #  Vista Funcional
 
 La vista funcional descompone el sistema en sus componentes principales y muestra cómo interactúan para cumplir los requerimientos.
