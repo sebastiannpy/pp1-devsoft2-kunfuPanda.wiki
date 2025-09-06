@@ -7,7 +7,7 @@
 | Visualización de mapas y pérdida de comunicación en ≤ 2 segundos | Mejora la eficiencia operativa de los operadores |
 | Cambios tecnológicos en ≤ 20 horas/hombre | Aumenta la capacidad de adaptación frente a nuevas tecnologías |
 | Cambios legales/económicos por país | Permite rápida expansión internacional cumpliendo normativas locales |
-| Desarrollo completo en 12 meses con equipo de 4 personas | Optimiza recursos humanos y financieros para cumplir plazos estratégicos |
+| Desarrollo completo en 12 meses | Reduce riesgos de retrasos y sobrecostos, alineando el proyecto con los objetivos corporativos |
 | Uso de tecnologías específicas: Python| Establece una base tecnológica moderna y escalable |
 | Seguridad total: confidencialidad, integridad, prevención de suplantaciones | Protege la reputación de la empresa y la privacidad del cliente |
 | Analítica predictiva con ejecución en ≤ 4 segundos | Agrega valor al servicio mediante prevención proactiva de incidentes |
