@@ -34,12 +34,12 @@ La vista funcional descompone el sistema en sus componentes principales y muestr
 ## Módulo de Recepción y Procesamiento de Señales
 
 - **Funcionalidad**:  
-  Recibe señales en tiempo real desde sensores. Escalable para hasta 50,000 señales por minuto. Procesamiento en menos de 2 segundos.
+  Recibe señales en tiempo real desde sensores. Escalable para hasta 50,000 señales por minuto.
 
 ## Módulo de Motor de Reglas y Acciones
 
 - **Funcionalidad**:  
-  Evalúa señales contra reglas definidas por el usuario. Dispara acciones como notificaciones o alarmas. Latencia menor a 5 segundos.
+  Evalúa señales contra reglas definidas por el usuario. Dispara acciones como notificaciones o alarmas.
 
 ## Módulo de Notificación
 
