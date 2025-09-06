@@ -36,9 +36,6 @@ La vista funcional descompone el sistema en sus componentes principales y muestr
 - **Funcionalidad**:  
   Recibe señales en tiempo real desde sensores. Escalable para hasta 50,000 señales por minuto. Procesamiento en menos de 2 segundos.
 
-- **Tecnologías**:  
-  Python, posible uso de message broker para ingesta.
-
 ## Módulo de Motor de Reglas y Acciones
 
 - **Funcionalidad**:  
@@ -47,7 +44,7 @@ La vista funcional descompone el sistema en sus componentes principales y muestr
 ## Módulo de Notificación
 
 - **Funcionalidad**:  
-  Envía alertas a clientes, familiares y servicios de emergencia por SMS, llamadas, etc.
+  Envía alertas a clientes, familiares y servicios de emergencia, llamadas.
 
 ## Módulo de Central de Monitoreo (Dashboard de Operadores)
 
