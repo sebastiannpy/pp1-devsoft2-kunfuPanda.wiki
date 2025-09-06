@@ -12,3 +12,4 @@
 | La compañia espera triplicar sus ventas en 3 meses | Objetivo de negocio |
 | Disponibilidad y monitoreo las 24 horas | Objetivo de negocio |
 | Arquitectura del sistema en menos de 4 meses | Objetivo de negocio | 
+| La base de datos a utilizar deberá ser PostgreSQL | Restricción tecnológica |
