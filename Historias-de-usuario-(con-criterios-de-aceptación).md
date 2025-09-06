@@ -1,6 +1,6 @@
  Historias de Usuario
 
-| #  | Rol             | Historia de Usuario                                                                 |
+|    | Rol             | Historia de Usuario                                                                 |
 |----|-----------------|-------------------------------------------------------------------------------------|
 | 1  | Usuario         | Como **Usuario** deseo poder crear y administrar múltiples ubicaciones, ejemplo (casa, oficina). |
 | 2  | Usuario         | Como **Usuario** quiero poder acceder a la aplicación mediante una aplicación móvil o aplicación web. |
