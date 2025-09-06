@@ -11,3 +11,4 @@
 | El presopuesto es de 120.000 usd para el proyecto | Restricción de negocio |
 | La compañia espera triplicar sus ventas en 3 meses | Objetivo de negocio |
 | Disponibilidad y monitoreo las 24 horas | Objetivo de negocio |
+| Arquitectura del sistema en menos de 4 meses | Objetivo de negocio | 
